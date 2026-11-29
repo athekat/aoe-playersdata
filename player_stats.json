@@ -35,18 +35,18 @@
             "lastmatchdate": "15/01/2026"
         },
         "4": {
-            "win": 86,
+            "win": 89,
             "losses": 57,
-            "rating": 1355,
+            "rating": 1400,
             "lastmatchdate": "29/11/2026"
         }
     },
     "sir_monkey": {
         "4": {
-            "win": 2617,
+            "win": 2618,
             "losses": 2732,
-            "rating": 1098,
-            "lastmatchdate": "28/11/2026"
+            "rating": 1115,
+            "lastmatchdate": "29/11/2026"
         },
         "3": {
             "win": 9,
