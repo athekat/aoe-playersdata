@@ -43,9 +43,9 @@
     },
     "sir_monkey": {
         "4": {
-            "win": 2618,
+            "win": 2620,
             "losses": 2732,
-            "rating": 1115,
+            "rating": 1145,
             "lastmatchdate": "29/11/2026"
         },
         "3": {
@@ -57,10 +57,10 @@
     },
     "nanox": {
         "4": {
-            "win": 1419,
+            "win": 1421,
             "losses": 1594,
-            "rating": 1105,
-            "lastmatchdate": "28/11/2026"
+            "rating": 1136,
+            "lastmatchdate": "29/11/2026"
         },
         "3": {
             "win": 9,
