@@ -35,18 +35,18 @@
             "lastmatchdate": "15/01/2026"
         },
         "4": {
-            "win": 94,
+            "win": 96,
             "losses": 61,
-            "rating": 1404,
-            "lastmatchdate": "09/12/2026"
+            "rating": 1424,
+            "lastmatchdate": "11/12/2026"
         }
     },
     "sir_monkey": {
         "4": {
-            "win": 2657,
-            "losses": 2770,
-            "rating": 1140,
-            "lastmatchdate": "10/12/2026"
+            "win": 2664,
+            "losses": 2775,
+            "rating": 1169,
+            "lastmatchdate": "11/12/2026"
         },
         "3": {
             "win": 9,
@@ -57,10 +57,10 @@
     },
     "nanox": {
         "4": {
-            "win": 1423,
-            "losses": 1596,
-            "rating": 1143,
-            "lastmatchdate": "09/12/2026"
+            "win": 1425,
+            "losses": 1598,
+            "rating": 1150,
+            "lastmatchdate": "11/12/2026"
         },
         "3": {
             "win": 9,
